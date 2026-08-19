@@ -46,7 +46,7 @@ button {
   padding: 0 24px;
 }
 
-/* ---------- Buttons ---------- */
+/* Buttons */
 
 .register-button {
   display: inline-flex;
@@ -68,7 +68,7 @@ button {
   box-shadow: 0 8px 18px rgba(91, 61, 240, 0.35);
 }
 
-/* ---------- Header ---------- */
+/* Header  */
 
 .mainheader {
   position: sticky;
@@ -136,7 +136,7 @@ button {
   margin: 5px 0;
 }
 
-/* ---------- Hero ---------- */
+/* Hero section */
 
 .hero {
   background:url("background.png");
@@ -204,6 +204,93 @@ button {
   flex-wrap: wrap;
 }
 
+/* registration section */
+.register-section {
+  background: rgb(220, 237, 253);
+  padding: 70px 0;
+}
+
+.register-tittle {
+  max-width: 640px;
+  margin: 0 auto;
+  background: white;
+  border-radius: 18px;
+  border: 1px solid rgb(230,227,245);
+  box-shadow: 0 10px 30px rgb(91, 61, 240);
+  padding: 44px 46px;
+}
+
+.register-tittle h2 {
+  text-align: center;
+  color: rgb(91, 61, 240);
+  font-size: 1.7rem;
+  margin: 0 0 8px;
+}
+
+.register-tittle p {
+  text-align: center;
+  color: rgb(77,75,102);
+  font-size: 0.92rem;
+  margin: 0 0 32px;
+}
+
+.part{
+  margin-bottom: 20px;
+}
+
+.part label {
+  display: block;
+  font-size: 0.88rem;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.part input,
+.part select
+{
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid rgb(230,227,245);
+  border-radius: 10px;
+  font-size: 0.92rem;
+  font-family: inherit;
+  color: rgb(24,22,51);
+  background: white;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+
+.part input:focus,
+.part select:focus {
+  outline: none;
+  border-color: rgb(91, 61, 240);
+  box-shadow: 0 0 0 3px rgba(91, 61, 240, 0.15);
+}
+
+.registion-submit {
+  width: 100%;
+  padding: 14px;
+  font-size: 1rem;
+  margin-top: 4px;
+  border: 2px solid black;
+  border-radius: 5px;
+}
+
+.registion-submit:hover{
+  border-color: rgb(91, 61, 240);
+}
+
+.register-note {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 20px;
+  font-size: 0.86rem;
+  color: rgb(91, 61, 240);
+  font-weight: 600;
+}
+
 @media (max-width: 960px) {
   .nav-links{
     gap: 40px;
@@ -222,10 +309,6 @@ button {
   .workshopname p.extraline {
     margin-left: auto;
     margin-right: auto;
-  }
-
-  .register-wrap {
-    padding: 34px 24px;
   }
 }
 
