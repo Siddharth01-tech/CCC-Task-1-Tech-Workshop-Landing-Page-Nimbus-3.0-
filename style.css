@@ -56,7 +56,7 @@ button {
   gap: 8px;
   padding: 13px 28px;
   border-radius: 10px;
-  font-size: 0.95rem;
+  font-size: 0.9rem;
   font-weight: 600;
   background: rgb(91, 61, 240);
   color: white;
@@ -83,7 +83,6 @@ button {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  /* height: 76px; */
 }
 
 .logo img{
@@ -128,7 +127,7 @@ button {
 }
 
 .side-line {
-    display: block;
+    display: none;
     background: transparent;
     border: none;
     padding: 3px;
@@ -162,7 +161,7 @@ button {
 }
 
 .mobile-links a:hover {
-    color: var(--purple);
+    color: white;
 }
 
 #menu-toggle:checked ~ .mobile-links {
